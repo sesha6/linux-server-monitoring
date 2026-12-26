@@ -1,0 +1,8 @@
+/var/log/linux-server-monitor/monitor.csv {
+    daily
+    rotate 14
+    compress
+    missingok
+    notifempty
+    create 0640 root adm
+}

@@ -1,0 +1,8 @@
+[Unit]
+Description=Linux Server Resource Monitor (one-shot)
+After=network.target
+
+[Service]
+Type=oneshot
+EnvironmentFile=-/etc/linux-server-monitor/monitor.env
+ExecStart=/opt/linux-server-monitoring/monitor.sh --once --service ssh
