@@ -1,0 +1,4 @@
+config/monitor.env
+logs/*.csv
+!logs/.gitkeep
+*.log
